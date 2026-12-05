@@ -1,0 +1,143 @@
+{
+  "gpu_name": "NVIDIA B300 SXM6 AC",
+  "total_vram_gib": 267.69,
+  "params": {
+    "grand_total_params": 2634369779,
+    "trainable_params": 2319523059,
+    "frozen_params": 314846720,
+    "trainable_tensors": 900,
+    "frozen_tensors": 16,
+    "frozen_names": [
+      "expert.action_in_proj.dt_proj.bias",
+      "expert.action_in_proj.dt_proj.weight",
+      "expert.action_in_proj.history_proj.0.bias",
+      "expert.action_in_proj.history_proj.0.weight",
+      "expert.action_in_proj.history_proj.2.bias",
+      "expert.action_in_proj.history_proj.2.weight",
+      "expert.action_in_proj.history_proj.3.bias",
+      "expert.action_in_proj.history_proj.3.weight",
+      "expert.action_in_proj.state_proj.weight",
+      "vlm.lm_head.weight",
+      "vlm.model.language_model.layers.27.mlp.fc1.weight",
+      "vlm.model.language_model.layers.27.mlp.fc2.weight",
+      "vlm.model.language_model.layers.27.post_attention_layernorm.weight",
+      "vlm.model.language_model.layers.27.self_attn.o_proj.weight",
+      "vlm.model.language_model.layers.27.self_attn.q_proj.weight",
+      "vlm.model.language_model.norm.weight"
+    ]
+  },
+  "runs": {
+    "bs4_8frames": {
+      "batch_size": 4,
+      "seq_len": 1393,
+      "total_image_tokens_in_batch": 4932,
+      "load_s": 2.42,
+      "static_weights_gib": 9.862,
+      "post_backward_gib": 18.597,
+      "post_optimizer_gib": 35.925,
+      "peak_allocated_gib": 77.314,
+      "peak_reserved_gib": 78.805,
+      "steady_step_time_s": 0.5681,
+      "steady_samples_per_s": 7.04,
+      "grad_check": {
+        "frozen_with_grad": [],
+        "trainable_no_grad": [],
+        "trainable_nonfinite": []
+      },
+      "steps": [
+        {
+          "step": 1,
+          "loss": 0.94182,
+          "grad_norm_pre_clip": 55.6273,
+          "step_time_s": 12.5312,
+          "samples_per_s": 0.32
+        },
+        {
+          "step": 2,
+          "loss": 0.43411,
+          "grad_norm_pre_clip": 87.0766,
+          "step_time_s": 0.5859,
+          "samples_per_s": 6.83
+        },
+        {
+          "step": 3,
+          "loss": 0.60542,
+          "grad_norm_pre_clip": 67.2057,
+          "step_time_s": 0.5655,
+          "samples_per_s": 7.07
+        },
+        {
+          "step": 4,
+          "loss": 0.22805,
+          "grad_norm_pre_clip": 13.4848,
+          "step_time_s": 0.5617,
+          "samples_per_s": 7.12
+        },
+        {
+          "step": 5,
+          "loss": 0.13736,
+          "grad_norm_pre_clip": 8.5255,
+          "step_time_s": 0.5645,
+          "samples_per_s": 7.09
+        },
+        {
+          "step": 6,
+          "loss": 0.07453,
+          "grad_norm_pre_clip": 3.7246,
+          "step_time_s": 0.563,
+          "samples_per_s": 7.11
+        }
+      ]
+    },
+    "bs8_8frames": {
+      "batch_size": 8,
+      "seq_len": 1395,
+      "total_image_tokens_in_batch": 9864,
+      "load_s": 2.04,
+      "static_weights_gib": 9.878,
+      "post_backward_gib": 18.679,
+      "post_optimizer_gib": 36.022,
+      "peak_allocated_gib": 123.193,
+      "peak_reserved_gib": 126.889,
+      "steady_step_time_s": 1.0127,
+      "steady_samples_per_s": 7.9,
+      "grad_check": {
+        "frozen_with_grad": [],
+        "trainable_no_grad": [],
+        "trainable_nonfinite": []
+      },
+      "steps": [
+        {
+          "step": 1,
+          "loss": 1.5456,
+          "grad_norm_pre_clip": 165.4445,
+          "step_time_s": 1.1879,
+          "samples_per_s": 6.73
+        },
+        {
+          "step": 2,
+          "loss": 0.7244,
+          "grad_norm_pre_clip": 36.4746,
+          "step_time_s": 0.9729,
+          "samples_per_s": 8.22
+        },
+        {
+          "step": 3,
+          "loss": 0.49112,
+          "grad_norm_pre_clip": 18.4359,
+          "step_time_s": 1.0524,
+          "samples_per_s": 7.6
+        }
+      ]
+    }
+  },
+  "h100_8gpu_zero2_baseline": {
+    "gpus": 8,
+    "per_device_batch_size": 4,
+    "global_batch_size": 1024,
+    "reserved_vram_per_gpu_gib": 59.0,
+    "update_time_s_global_1024": 22.0,
+    "effective_samples_per_s_total": 46.55,
+    "effective_samples_per_s_per_gpu": 5.82
+  }
+}

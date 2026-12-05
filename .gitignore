@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Next.js
+web/.next/
+web/out/
+
+# Local env & generated scratch
+.env
+.env.local
+assets_gen/
+*.log
+.DS_Store

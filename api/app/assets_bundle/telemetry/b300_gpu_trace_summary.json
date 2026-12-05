@@ -1,0 +1,70 @@
+{
+  "phases": [
+    {
+      "name": "1. Idle",
+      "t0": 0.0,
+      "t1": 2.39,
+      "gpu_util_mean": 0.0,
+      "gpu_util_max": 0.0,
+      "mem_util_mean": 0.0,
+      "vram_max_gib": 0.03,
+      "power_mean_w": 128.9,
+      "power_max_w": 134.3
+    },
+    {
+      "name": "2. Load + Warmup",
+      "t0": 3.82,
+      "t1": 7.55,
+      "gpu_util_mean": 4.0,
+      "gpu_util_max": 21.0,
+      "mem_util_mean": 0.1,
+      "vram_max_gib": 6.0,
+      "power_mean_w": 182.5,
+      "power_max_w": 189.9
+    },
+    {
+      "name": "3. Inference BS=1 (BF16)",
+      "t0": 7.55,
+      "t1": 10.18,
+      "gpu_util_mean": 35.4,
+      "gpu_util_max": 44.0,
+      "mem_util_mean": 1.2,
+      "vram_max_gib": 6.0,
+      "power_mean_w": 228.1,
+      "power_max_w": 241.9
+    },
+    {
+      "name": "4. Batched Infer BS=16",
+      "t0": 10.18,
+      "t1": 11.16,
+      "gpu_util_mean": 43.3,
+      "gpu_util_max": 46.0,
+      "mem_util_mean": 2.0,
+      "vram_max_gib": 6.0,
+      "power_mean_w": 237.2,
+      "power_max_w": 240.1
+    },
+    {
+      "name": "5. Single-GPU SFT (Smoke)",
+      "t0": 12.7,
+      "t1": 34.91,
+      "gpu_util_mean": 26.1,
+      "gpu_util_max": 100.0,
+      "mem_util_mean": 5.8,
+      "vram_max_gib": 128.52,
+      "power_mean_w": 280.7,
+      "power_max_w": 539.1
+    },
+    {
+      "name": "6. Cooldown",
+      "t0": 34.91,
+      "t1": 36.41,
+      "gpu_util_mean": 1.4,
+      "gpu_util_max": 9.0,
+      "mem_util_mean": 0.1,
+      "vram_max_gib": 0.79,
+      "power_mean_w": 184.8,
+      "power_max_w": 185.7
+    }
+  ]
+}

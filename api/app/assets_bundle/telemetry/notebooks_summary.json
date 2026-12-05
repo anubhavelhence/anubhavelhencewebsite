@@ -1,0 +1,563 @@
+{
+  "embodied_vqa": {
+    "notebook": "embodied_vqa.ipynb",
+    "elapsed_s": 27.94,
+    "ipynb": "/home/anubhav/alpamayo_results/embodied_vqa.ipynb",
+    "html": "/home/anubhav/alpamayo_results/embodied_vqa.html",
+    "figures": [
+      "vqa_frame_1306.png",
+      "vqa_frame_3049.png",
+      "vqa_erqa_item6.png"
+    ],
+    "outputs": [
+      {
+        "cell": 2,
+        "output": "/home/anubhav/alpamayo_ws/alpamayo2-edge-robotics/.venv/lib/python3.12/site-packages/tqdm/auto.py:21: TqdmWarning: IProgress not found. Please update jupyter and ipywidgets. See https://ipywidgets.readthedocs.io/en/stable/user_install.html\n  from .autonotebook import tqdm as notebook_tqdm\n\rLoading weights:   0%|                                 | 0/916 [00:00<?, ?it/s]\rLoading weights: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 916/916 [00:00<00:00, 11786.63it/s]"
+      },
+      {
+        "cell": 4,
+        "output": "Downloading https://airlab-cloud.andrew.cmu.edu:8080/swift/v1/AUTH_ac8533a83cff4d48bc8c608ad222d330/tartandrive2/kitti/all_topics/turnpike_warehouse_2023-09-13-19-03-05/gps_odom/odometry.npy (1.6 MB) to /home/anubhav/.cache/alpamayo2-edge-robotics/tartandrive2/turnpike_warehouse_2023-09-13-19-03-05/gps_odom/odometry.npy\nDownloading https://airlab-cloud.andrew.cmu.edu:8080/swift/v1/AUTH_ac8533a83cff4d48bc8c608ad222d330/tartandrive2/kitti/all_topics/turnpike_warehouse_2023-09-13-19-03-05/gps_odom/timestamps.txt (0.4 MB) to /home/anubhav/.cache/alpamayo2-edge-robotics/tartandrive2/turnpike_warehouse_2023-09-13-19-03-05/gps_odom/timestamps.txt\nDownloading https://airlab-cloud.andrew.cmu.edu:8080/swift/v1/AUTH_ac8533a83cff4d48bc8c608ad222d330/tartandrive2/kitti/all_topics/turnpike_warehouse_2023-09-13-19-03-05/image_left_color.tar (2,610.1 MB) to /home/anubhav/.cache/alpamayo2-edge-robotics/tartandrive2/turnpike_warehouse_2023-09-13-19-03-05/image_left_color.tar\n  268.4 MB of 2,610.1 MB\n  536.9 MB of 2,610.1 MB\n  805.3 MB of 2,610.1 MB\n  1,073.7 MB of 2,610.1 MB\n  1,342.2 MB of 2,610.1 MB\n  1,610.6 MB of 2,610.1 MB\n  1,879.0 MB of 2,610.1 MB\n  2,147.5 MB of 2,610.1 MB\n  2,415.9 MB of 2,610.1 MB\nRecording frame 1306\nRecording frame 3049"
+      },
+      {
+        "cell": 6,
+        "output": "No"
+      },
+      {
+        "cell": 8,
+        "output": "yes"
+      },
+      {
+        "cell": 11,
+        "output": "What color arrow should the robot follow to move the apple in between the green can and the orange?\nChoices:\nA. Red.\nB. Blue.\nC. Green.\nD. Orange.\nPlease answer directly with only the letter of the correct option and nothing else.\nPrediction: 'B'\nReference: B\nExact match: True"
+      }
+    ]
+  },
+  "offroad_open_loop": {
+    "notebook": "offroad_open_loop.ipynb",
+    "elapsed_s": 13.59,
+    "ipynb": "/home/anubhav/alpamayo_results/offroad_open_loop.ipynb",
+    "html": "/home/anubhav/alpamayo_results/offroad_open_loop.html",
+    "figures": [
+      "offroad_open_loop_trajectory.png"
+    ],
+    "outputs": [
+      {
+        "cell": 2,
+        "output": "/home/anubhav/alpamayo_ws/alpamayo2-edge-robotics/.venv/lib/python3.12/site-packages/tqdm/auto.py:21: TqdmWarning: IProgress not found. Please update jupyter and ipywidgets. See https://ipywidgets.readthedocs.io/en/stable/user_install.html\n  from .autonotebook import tqdm as notebook_tqdm\n\rLoading weights:   0%|                                 | 0/916 [00:00<?, ?it/s]\rLoading weights: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 916/916 [00:00<00:00, 10631.21it/s]\nIn the cache: /home/anubhav/.cache/alpamayo2-edge-robotics/tartandrive2/turnpike_warehouse_2023-09-13-19-03-05/gps_odom/odometry.npy (1.6 MB)\nIn the cache: /home/anubhav/.cache/alpamayo2-edge-robotics/tartandrive2/turnpike_warehouse_2023-09-13-19-03-05/gps_odom/timestamps.txt (0.4 MB)\nIn the cache: /home/anubhav/.cache/alpamayo2-edge-robotics/tartandrive2/turnpike_warehouse_2023-09-13-19-03-05/image_left_color.tar (2,610.1 MB)"
+      },
+      {
+        "cell": 8,
+        "output": "Average displacement error: 0.30 m\nFinal displacement error (4 s): 0.85 m"
+      }
+    ]
+  },
+  "diagnostics": {
+    "run_index": 0,
+    "total_runs": 1,
+    "longest_run_frames": 2647,
+    "usable_frames": 2646,
+    "mean_seed0_ade_m": 0.305,
+    "mean_seed0_fde_m": 0.848,
+    "moments": [
+      {
+        "moment": 0,
+        "num_frames": 8,
+        "frame_indices": [
+          0,
+          2,
+          5,
+          8,
+          10,
+          13,
+          16,
+          17
+        ],
+        "token_budgets_front": [
+          81,
+          91,
+          106,
+          129,
+          164,
+          220,
+          256,
+          256
+        ],
+        "actual_image_tokens": 1183,
+        "total_prompt_tokens": 1366,
+        "image_grid_thw": [
+          [
+            1,
+            12,
+            24
+          ],
+          [
+            1,
+            12,
+            26
+          ],
+          [
+            1,
+            14,
+            28
+          ],
+          [
+            1,
+            16,
+            30
+          ],
+          [
+            1,
+            18,
+            34
+          ],
+          [
+            1,
+            20,
+            40
+          ],
+          [
+            1,
+            22,
+            42
+          ],
+          [
+            1,
+            22,
+            42
+          ]
+        ],
+        "pose_history_valid_slots": 8,
+        "estimated_speed_mps": 4.921,
+        "goal_m": [
+          7.524,
+          -0.884
+        ],
+        "seed0_ade_m": 0.209,
+        "seed0_fde_m": 0.621,
+        "multi_seed_ade_m": 0.298,
+        "multi_seed_fde_m": 0.736,
+        "final_wp_seed_spread_xy_m": [
+          0.2177,
+          0.0855
+        ],
+        "avg_gpu_sample_ms": 540.35
+      },
+      {
+        "moment": 1,
+        "num_frames": 8,
+        "frame_indices": [
+          0,
+          5,
+          11,
+          17,
+          22,
+          28,
+          34,
+          35
+        ],
+        "token_budgets_front": [
+          81,
+          91,
+          106,
+          129,
+          164,
+          220,
+          256,
+          256
+        ],
+        "actual_image_tokens": 1183,
+        "total_prompt_tokens": 1368,
+        "image_grid_thw": [
+          [
+            1,
+            12,
+            24
+          ],
+          [
+            1,
+            12,
+            26
+          ],
+          [
+            1,
+            14,
+            28
+          ],
+          [
+            1,
+            16,
+            30
+          ],
+          [
+            1,
+            18,
+            34
+          ],
+          [
+            1,
+            20,
+            40
+          ],
+          [
+            1,
+            22,
+            42
+          ],
+          [
+            1,
+            22,
+            42
+          ]
+        ],
+        "pose_history_valid_slots": 8,
+        "estimated_speed_mps": 5.569,
+        "goal_m": [
+          8.959,
+          -0.081
+        ],
+        "seed0_ade_m": 0.378,
+        "seed0_fde_m": 0.817,
+        "multi_seed_ade_m": 0.499,
+        "multi_seed_fde_m": 0.995,
+        "final_wp_seed_spread_xy_m": [
+          0.1557,
+          0.0898
+        ],
+        "avg_gpu_sample_ms": 198.37
+      },
+      {
+        "moment": 2,
+        "num_frames": 8,
+        "frame_indices": [
+          0,
+          8,
+          17,
+          26,
+          34,
+          43,
+          52,
+          53
+        ],
+        "token_budgets_front": [
+          81,
+          91,
+          106,
+          129,
+          164,
+          220,
+          256,
+          256
+        ],
+        "actual_image_tokens": 1183,
+        "total_prompt_tokens": 1368,
+        "image_grid_thw": [
+          [
+            1,
+            12,
+            24
+          ],
+          [
+            1,
+            12,
+            26
+          ],
+          [
+            1,
+            14,
+            28
+          ],
+          [
+            1,
+            16,
+            30
+          ],
+          [
+            1,
+            18,
+            34
+          ],
+          [
+            1,
+            20,
+            40
+          ],
+          [
+            1,
+            22,
+            42
+          ],
+          [
+            1,
+            22,
+            42
+          ]
+        ],
+        "pose_history_valid_slots": 8,
+        "estimated_speed_mps": 4.346,
+        "goal_m": [
+          7.2,
+          -0.054
+        ],
+        "seed0_ade_m": 0.156,
+        "seed0_fde_m": 0.408,
+        "multi_seed_ade_m": 0.159,
+        "multi_seed_fde_m": 0.447,
+        "final_wp_seed_spread_xy_m": [
+          0.0728,
+          0.0485
+        ],
+        "avg_gpu_sample_ms": 197.76
+      },
+      {
+        "moment": 3,
+        "num_frames": 8,
+        "frame_indices": [
+          0,
+          11,
+          23,
+          35,
+          46,
+          58,
+          70,
+          71
+        ],
+        "token_budgets_front": [
+          81,
+          91,
+          106,
+          129,
+          164,
+          220,
+          256,
+          256
+        ],
+        "actual_image_tokens": 1183,
+        "total_prompt_tokens": 1369,
+        "image_grid_thw": [
+          [
+            1,
+            12,
+            24
+          ],
+          [
+            1,
+            12,
+            26
+          ],
+          [
+            1,
+            14,
+            28
+          ],
+          [
+            1,
+            16,
+            30
+          ],
+          [
+            1,
+            18,
+            34
+          ],
+          [
+            1,
+            20,
+            40
+          ],
+          [
+            1,
+            22,
+            42
+          ],
+          [
+            1,
+            22,
+            42
+          ]
+        ],
+        "pose_history_valid_slots": 8,
+        "estimated_speed_mps": 5.601,
+        "goal_m": [
+          9.784,
+          -0.625
+        ],
+        "seed0_ade_m": 0.696,
+        "seed0_fde_m": 2.118,
+        "multi_seed_ade_m": 0.795,
+        "multi_seed_fde_m": 2.222,
+        "final_wp_seed_spread_xy_m": [
+          0.1806,
+          0.1072
+        ],
+        "avg_gpu_sample_ms": 199.78
+      },
+      {
+        "moment": 4,
+        "num_frames": 8,
+        "frame_indices": [
+          0,
+          14,
+          29,
+          44,
+          58,
+          73,
+          88,
+          89
+        ],
+        "token_budgets_front": [
+          81,
+          91,
+          106,
+          129,
+          164,
+          220,
+          256,
+          256
+        ],
+        "actual_image_tokens": 1183,
+        "total_prompt_tokens": 1369,
+        "image_grid_thw": [
+          [
+            1,
+            12,
+            24
+          ],
+          [
+            1,
+            12,
+            26
+          ],
+          [
+            1,
+            14,
+            28
+          ],
+          [
+            1,
+            16,
+            30
+          ],
+          [
+            1,
+            18,
+            34
+          ],
+          [
+            1,
+            20,
+            40
+          ],
+          [
+            1,
+            22,
+            42
+          ],
+          [
+            1,
+            22,
+            42
+          ]
+        ],
+        "pose_history_valid_slots": 8,
+        "estimated_speed_mps": 4.589,
+        "goal_m": [
+          6.986,
+          -0.864
+        ],
+        "seed0_ade_m": 0.178,
+        "seed0_fde_m": 0.506,
+        "multi_seed_ade_m": 0.306,
+        "multi_seed_fde_m": 0.734,
+        "final_wp_seed_spread_xy_m": [
+          0.2058,
+          0.0714
+        ],
+        "avg_gpu_sample_ms": 197.15
+      },
+      {
+        "moment": 5,
+        "num_frames": 8,
+        "frame_indices": [
+          0,
+          17,
+          35,
+          53,
+          70,
+          88,
+          106,
+          107
+        ],
+        "token_budgets_front": [
+          81,
+          91,
+          106,
+          129,
+          164,
+          220,
+          256,
+          256
+        ],
+        "actual_image_tokens": 1183,
+        "total_prompt_tokens": 1372,
+        "image_grid_thw": [
+          [
+            1,
+            12,
+            24
+          ],
+          [
+            1,
+            12,
+            26
+          ],
+          [
+            1,
+            14,
+            28
+          ],
+          [
+            1,
+            16,
+            30
+          ],
+          [
+            1,
+            18,
+            34
+          ],
+          [
+            1,
+            20,
+            40
+          ],
+          [
+            1,
+            22,
+            42
+          ],
+          [
+            1,
+            22,
+            42
+          ]
+        ],
+        "pose_history_valid_slots": 8,
+        "estimated_speed_mps": 9.395,
+        "goal_m": [
+          14.687,
+          -0.524
+        ],
+        "seed0_ade_m": 0.214,
+        "seed0_fde_m": 0.616,
+        "multi_seed_ade_m": 0.371,
+        "multi_seed_fde_m": 0.848,
+        "final_wp_seed_spread_xy_m": [
+          0.3978,
+          0.0985
+        ],
+        "avg_gpu_sample_ms": 198.12
+      }
+    ],
+    "multimoment_plot": "offroad_multimoment_analysis.png"
+  }
+}
