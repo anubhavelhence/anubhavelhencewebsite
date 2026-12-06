@@ -9,13 +9,14 @@ router = APIRouter(prefix="/api/articles", tags=["articles"])
 AUTHOR = AuthorOut(
     slug="anubhav-elhence",
     name="Anubhav Elhence",
-    role="Ph.D. Researcher in Physical AI, Robotics & Hardware-Software Codesign",
-    affiliation="BITS Pilani — Lab In-Charge, IoT Tinker Lab",
+    role="Software Engineer — Data Center Infrastructure Management (PIE)",
+    affiliation="Google · Bangalore (Ex-AMD · Ph.D., BITS Pilani)",
     bio=(
-        "Ph.D. researcher at BITS Pilani under the SERB-DST ASEAN-India Collaborative Project, "
-        "leading the IoT Tinker Lab (20+ mentored students, ₹80L funded research). Works across "
-        "GPU microarchitecture, FPGAs (Vivado/Vitis), real-time computer vision, Vision-Language-Action "
-        "models, and closed-loop humanoid robotics."
+        "Software Engineer at Google in the Data Center Infrastructure Management (PIE) organization, "
+        "specializing in backend systems orchestration, hermetic integration testing, and agentic GenAI "
+        "workflows (LLMs, A2A, MCP). Previously Co-founder & CTO at KVGAI Tech, Ph.D. scholar & Lab In-Charge "
+        "(IoT Tinker Lab) at BITS Pilani, Australia-India Fellow (La Trobe), CISCO-NUS Research Intern, and "
+        "Design Engineer at AMD (DPU IP & RTL verification). 11 peer-reviewed papers & 1 filed FPGA patent."
     ),
     email="elhenceanubhav@gmail.com",
     linkedin_url="https://www.linkedin.com/in/anubhavelhence",

@@ -78,16 +78,19 @@ INSERT INTO public.authors (
 ) VALUES (
     'anubhav-elhence',
     'Anubhav Elhence',
-    'Ph.D. Researcher in Physical AI, Robotics & Hardware-Software Codesign',
-    'BITS Pilani — Lab In-Charge, IoT Tinker Lab',
-    'Ph.D. researcher at BITS Pilani working under the SERB-DST ASEAN-India Collaborative Project on real-time computer vision, embedded AI, robotics, and hardware-software codesign. Lab In-charge of the IoT Tinker Lab (20+ mentored students, ₹80L research funding), building across FPGAs, GPU silicon, Vision-Language-Action (VLA) models, and autonomous systems.',
+    'Software Engineer — Data Center Infrastructure Management (PIE)',
+    'Google · Bangalore (Ex-AMD · Ph.D., BITS Pilani)',
+    'Software Engineer at Google in the Data Center Infrastructure Management (PIE) organization, specializing in backend systems orchestration, hermetic integration testing, and agentic GenAI workflows (LLMs, A2A, MCP). Previously Co-founder & CTO at KVGAI Tech, Ph.D. scholar & Lab In-Charge (IoT Tinker Lab) at BITS Pilani, Australia-India Fellow (La Trobe), CISCO-NUS Research Intern, and Design Engineer at AMD (DPU IP & RTL verification). 11 peer-reviewed papers & 1 filed FPGA patent.',
     'elhenceanubhav@gmail.com',
     'https://www.linkedin.com/in/anubhavelhence',
     'https://github.com/anubhavelhence',
     'https://www.youtube.com/@AIoTBlocks',
     'https://www.researchgate.net/profile/Anubhav-Elhence',
     'https://anubhavelhence.com'
-) ON CONFLICT (slug) DO NOTHING;
+) ON CONFLICT (slug) DO UPDATE SET
+    role = EXCLUDED.role,
+    affiliation = EXCLUDED.affiliation,
+    bio = EXCLUDED.bio;
 
 -- Seed flagship interactive investigation
 INSERT INTO public.articles (

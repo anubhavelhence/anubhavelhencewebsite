@@ -1,6 +1,6 @@
 # anubhavelhence.com — Physical AI, GPU Silicon & Robotics Publication
 
-Production monorepo powering **[anubhavelhence.com](https://anubhavelhence.com)** — an interactive technical publication, WebGL hardware explainer studio, and empirical robotics benchmark lab by **Anubhav Elhence** (Ph.D. Researcher, BITS Pilani · Lab In-Charge, IoT Tinker Lab).
+Production monorepo powering **[anubhavelhence.com](https://anubhavelhence.com)** — an interactive technical publication, WebGL hardware explainer studio, and empirical robotics benchmark lab by **Anubhav Elhence** (Software Engineer at Google — Data Center Infrastructure Management · Ex-AMD · Ph.D., BITS Pilani).
 
 Built so that **on any fresh computer** you can reproduce both the full production web stack (**Next.js 15 + FastAPI + Supabase + Railway + Cloudflare**) and the underlying **NVIDIA Blackwell B300 / Alpamayo 2 Edge VLA / Unitree G1 MuJoCo** experiments, while preserving a consistent editorial and visual identity across every future monograph.
 

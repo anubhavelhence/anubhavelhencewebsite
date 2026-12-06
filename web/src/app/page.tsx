@@ -25,10 +25,13 @@ export default function HomePage() {
             </h1>
 
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-600">
-              I&apos;m <strong className="text-slate-900">{AUTHOR_PROFILE.name}</strong> — Ph.D. researcher at{" "}
-              <strong className="text-slate-900">BITS Pilani</strong> and Lab In-Charge of the IoT Tinker Lab.
-              Here I publish interactive WebGL hardware explainers, empirical Blackwell B300 &amp; FPGA benchmarks,
-              and reproducible robotics experiments built to be clear to newcomers yet rigorous enough for a Ph.D. defense.
+              I&apos;m <strong className="text-slate-900">{AUTHOR_PROFILE.name}</strong> — Software Engineer at{" "}
+              <strong className="text-slate-900">Google</strong> in the{" "}
+              <strong className="text-slate-900">Data Center &amp; Infrastructure (PIE)</strong> team, building
+              scalable infrastructure orchestration and agentic AI workflows. Previously an{" "}
+              <strong className="text-slate-900">AMD</strong> DPU/RTL Design Engineer and{" "}
+              <strong className="text-slate-900">BITS Pilani</strong> Ph.D. researcher, I publish interactive WebGL
+              hardware explainers, empirical Blackwell B300 &amp; FPGA benchmarks, and reproducible robotics experiments.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -222,7 +225,7 @@ export default function HomePage() {
                     className="h-7 w-7 rounded-full object-cover ring-1 ring-slate-200"
                   />
                   <span>
-                    By <strong className="text-slate-900">{AUTHOR_PROFILE.name}</strong> · BITS Pilani
+                    By <strong className="text-slate-900">{AUTHOR_PROFILE.name}</strong> · Google (Data Center &amp; Infrastructure) · Ph.D., BITS Pilani
                   </span>
                 </div>
                 <Link

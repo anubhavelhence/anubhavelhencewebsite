@@ -8,7 +8,7 @@ export async function GET() {
   <channel>
     <title>Anubhav Elhence — Physical AI, GPU Silicon &amp; Robotics</title>
     <link>${SITE_URL}</link>
-    <description>Interactive engineering monographs, Blackwell B300 benchmarks, and closed-loop humanoid robotics research by Anubhav Elhence (BITS Pilani).</description>
+    <description>Interactive engineering monographs, Blackwell B300 benchmarks, and closed-loop humanoid robotics research by Anubhav Elhence — Software Engineer at Google (Data Center &amp; Infrastructure) and Ph.D. researcher (BITS Pilani).</description>
     <language>en-us</language>
     <lastBuildDate>Sun, 06 Dec 2026 04:00:00 GMT</lastBuildDate>
     <image>

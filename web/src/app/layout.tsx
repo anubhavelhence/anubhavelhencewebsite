@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     template: "%s | Anubhav Elhence",
   },
   description:
-    "Interactive systems monographs, empirical Blackwell B300 & FPGA benchmarks, WebGL hardware explainers, and closed-loop humanoid robotics research by Anubhav Elhence (BITS Pilani).",
+    "Interactive systems monographs, empirical Blackwell B300 & FPGA benchmarks, WebGL hardware explainers, and closed-loop humanoid robotics research by Anubhav Elhence — Software Engineer at Google (Data Center & Infrastructure) and Ph.D. researcher (BITS Pilani).",
   authors: [{ name: AUTHOR_PROFILE.name, url: AUTHOR_PROFILE.linkedin }],
   creator: AUTHOR_PROFILE.name,
   publisher: "Anubhav Elhence",
@@ -69,7 +69,12 @@ export default function RootLayout({
     url: SITE_URL,
     image: AUTHOR_PROFILE.photoUrl,
     jobTitle: AUTHOR_PROFILE.role,
-    affiliation: {
+    worksFor: {
+      "@type": "Organization",
+      name: "Google",
+      department: "Data Center Infrastructure Management (PIE)",
+    },
+    alumniOf: {
       "@type": "CollegeOrUniversity",
       name: "BITS Pilani",
     },
