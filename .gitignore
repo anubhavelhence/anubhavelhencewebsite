@@ -12,5 +12,6 @@ web/out/
 .env
 .env.local
 assets_gen/
+supabase/.temp/
 *.log
 .DS_Store
