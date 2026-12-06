@@ -8,9 +8,16 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-3">
           <div>
             <div className="flex items-center gap-2.5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-slate-900 font-mono text-xs font-bold text-teal-400">
-                AE
-              </div>
+              <img
+                src={AUTHOR_PROFILE.avatarUrl}
+                alt={AUTHOR_PROFILE.name}
+                width={32}
+                height={32}
+                loading="eager"
+                decoding="sync"
+                data-no-lightbox="true"
+                className="h-8 w-8 rounded-full object-cover ring-1 ring-slate-300"
+              />
               <span className="font-serif text-lg font-semibold text-slate-900">
                 anubhavelhence.com
               </span>
@@ -61,6 +68,11 @@ export function Footer() {
               Connect & Research Profiles
             </h4>
             <ul className="mt-3 space-y-2 text-sm text-slate-600">
+              <li>
+                <a href={AUTHOR_PROFILE.cvUrl} target="_blank" rel="noopener noreferrer" className="font-medium text-teal-700 hover:underline">
+                  Curriculum Vitae — Download CV (PDF)
+                </a>
+              </li>
               <li>
                 <a href={AUTHOR_PROFILE.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-blue-600">
                   LinkedIn — /in/anubhavelhence

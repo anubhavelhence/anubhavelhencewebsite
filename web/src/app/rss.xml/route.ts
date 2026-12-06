@@ -11,6 +11,11 @@ export async function GET() {
     <description>Interactive engineering monographs, Blackwell B300 benchmarks, and closed-loop humanoid robotics research by Anubhav Elhence (BITS Pilani).</description>
     <language>en-us</language>
     <lastBuildDate>Sun, 06 Dec 2026 04:00:00 GMT</lastBuildDate>
+    <image>
+      <url>${AUTHOR_PROFILE.photoUrl}</url>
+      <title>Anubhav Elhence — Physical AI, GPU Silicon &amp; Robotics</title>
+      <link>${SITE_URL}</link>
+    </image>
     <atom:link href="${SITE_URL}/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>From Silicon Bits to Walking Humanoids: Dissecting NVIDIA Alpamayo 2 Edge (2.6B VLA) on Blackwell B300 &amp; Pascal Silicon</title>

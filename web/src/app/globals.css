@@ -91,3 +91,7 @@ body {
 .animate-float-slow {
   animation: floatSlow 5.5s ease-in-out infinite;
 }
+
+main img:not([data-no-lightbox="true"]) {
+  cursor: zoom-in;
+}

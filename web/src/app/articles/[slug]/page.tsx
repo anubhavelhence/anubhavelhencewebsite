@@ -6,6 +6,7 @@ import {
   Clock,
   Cpu,
   ExternalLink,
+  FileText,
   FlaskConical,
   Layers,
   ShieldAlert,
@@ -116,12 +117,19 @@ export default async function FlagshipArticlePage({
       "@type": "Person",
       name: AUTHOR_PROFILE.name,
       url: `${SITE_URL}/about`,
+      image: AUTHOR_PROFILE.photoUrl,
       sameAs: [AUTHOR_PROFILE.linkedin, AUTHOR_PROFILE.github, AUTHOR_PROFILE.researchgate],
     },
     publisher: {
       "@type": "Organization",
       name: "Anubhav Elhence — Physical AI & Systems",
       url: SITE_URL,
+      logo: {
+        "@type": "ImageObject",
+        url: AUTHOR_PROFILE.photoUrl,
+        width: 500,
+        height: 500,
+      },
     },
     articleSection: "Physical AI & GPU Systems",
     wordCount: 7400,
@@ -168,9 +176,18 @@ export default async function FlagshipArticlePage({
         {/* Byline Strip */}
         <div className="mt-7 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white px-5 py-4 shadow-xs">
           <div className="flex items-center gap-3.5">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-slate-900 font-mono text-sm font-bold text-teal-400">
-              AE
-            </div>
+            <img
+              src={AUTHOR_PROFILE.avatarUrl}
+              data-full-src={AUTHOR_PROFILE.photoUrl}
+              data-lightbox="true"
+              alt={AUTHOR_PROFILE.name}
+              width={44}
+              height={44}
+              loading="eager"
+              decoding="sync"
+              fetchPriority="high"
+              className="h-11 w-11 cursor-zoom-in rounded-full object-cover ring-2 ring-slate-200"
+            />
             <div>
               <div className="font-serif text-base font-semibold text-slate-950">
                 {AUTHOR_PROFILE.name}
@@ -180,14 +197,24 @@ export default async function FlagshipArticlePage({
               </div>
             </div>
           </div>
-          <a
-            href={AUTHOR_PROFILE.linkedin}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-full bg-blue-600 px-4 py-1.5 text-xs font-semibold text-white hover:bg-blue-700"
-          >
-            Follow on LinkedIn <ExternalLink className="h-3 w-3" />
-          </a>
+          <div className="flex items-center gap-2">
+            <a
+              href={AUTHOR_PROFILE.cvUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-800 hover:border-slate-900"
+            >
+              <FileText className="h-3.5 w-3.5 text-teal-700" /> CV (PDF)
+            </a>
+            <a
+              href={AUTHOR_PROFILE.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full bg-blue-600 px-4 py-1.5 text-xs font-semibold text-white hover:bg-blue-700"
+            >
+              Follow on LinkedIn <ExternalLink className="h-3 w-3" />
+            </a>
+          </div>
         </div>
       </header>
 

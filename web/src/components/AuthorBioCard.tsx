@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowUpRight, CheckCircle2, Mail } from "lucide-react";
+import { ArrowUpRight, CheckCircle2, FileText, Mail } from "lucide-react";
 import { API_URL, AUTHOR_PROFILE } from "@/lib/b300-data";
 
 export function AuthorBioCard() {
@@ -12,9 +12,19 @@ export function AuthorBioCard() {
       className="my-12 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs sm:p-8"
     >
       <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
-        <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-slate-900 font-mono text-xl font-bold text-teal-400 shadow-md">
-          AE
-        </div>
+        <img
+          src={AUTHOR_PROFILE.avatarUrl}
+          data-full-src={AUTHOR_PROFILE.photoUrl}
+          data-lightbox="true"
+          itemProp="image"
+          alt={AUTHOR_PROFILE.name}
+          width={72}
+          height={72}
+          loading="eager"
+          decoding="sync"
+          fetchPriority="high"
+          className="h-18 w-18 shrink-0 cursor-zoom-in rounded-full object-cover shadow-md ring-2 ring-teal-500/30"
+        />
         <div className="flex-1">
           <div className="font-mono text-[11px] font-semibold uppercase tracking-widest text-teal-700">
             About the Author · Verified Research Publisher
@@ -30,6 +40,15 @@ export function AuthorBioCard() {
           </p>
 
           <div className="mt-4 flex flex-wrap gap-2">
+            <a
+              href={AUTHOR_PROFILE.cvUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full bg-teal-600 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-teal-700"
+            >
+              <FileText className="h-3.5 w-3.5" />
+              Download CV (PDF)
+            </a>
             {[
               { label: "LinkedIn", href: AUTHOR_PROFILE.linkedin, cls: "bg-blue-600 text-white hover:bg-blue-700" },
               { label: "GitHub", href: AUTHOR_PROFILE.github, cls: "bg-slate-900 text-white hover:bg-slate-800" },

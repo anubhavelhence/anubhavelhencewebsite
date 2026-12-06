@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, BookOpen, Cpu, FlaskConical, Play, Terminal } from "lucide-react";
+import { ArrowRight, BookOpen, Cpu, FileText, FlaskConical, Play, Terminal } from "lucide-react";
 import { AUTHOR_PROFILE } from "@/lib/b300-data";
 import { MEDIA } from "@/lib/media";
 import { AuthorBioCard, NewsletterBox } from "@/components/AuthorBioCard";
@@ -48,6 +48,16 @@ export default function HomePage() {
                 <Terminal className="h-4 w-4 text-blue-600" />
                 Launch GPU Repo Sandbox
               </Link>
+
+              <a
+                href={AUTHOR_PROFILE.cvUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-teal-300 bg-teal-50/80 px-5 py-3 text-sm font-semibold text-teal-900 shadow-xs transition hover:border-teal-600 hover:bg-teal-100/80"
+              >
+                <FileText className="h-4 w-4 text-teal-700" />
+                Download CV (PDF)
+              </a>
             </div>
 
             {/* Live Empirical Credentials Bar */}
@@ -200,8 +210,20 @@ export default function HomePage() {
               </div>
 
               <div className="mt-7 flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-5">
-                <div className="text-xs text-slate-600">
-                  By <strong className="text-slate-900">{AUTHOR_PROFILE.name}</strong> · BITS Pilani
+                <div className="flex items-center gap-2.5 text-xs text-slate-600">
+                  <img
+                    src={AUTHOR_PROFILE.avatarUrl}
+                    alt={AUTHOR_PROFILE.name}
+                    width={28}
+                    height={28}
+                    loading="eager"
+                    decoding="sync"
+                    data-no-lightbox="true"
+                    className="h-7 w-7 rounded-full object-cover ring-1 ring-slate-200"
+                  />
+                  <span>
+                    By <strong className="text-slate-900">{AUTHOR_PROFILE.name}</strong> · BITS Pilani
+                  </span>
                 </div>
                 <Link
                   href="/articles/nvidia-alpamayo-2-edge-b300-hardware-to-humanoid"

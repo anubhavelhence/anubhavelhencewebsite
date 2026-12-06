@@ -3,6 +3,7 @@ import { Inter, JetBrains_Mono, Newsreader } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { GlobalImageLightbox } from "@/components/GlobalImageLightbox";
 import { AUTHOR_PROFILE, SITE_URL } from "@/lib/b300-data";
 import { MEDIA } from "@/lib/media";
 
@@ -66,6 +67,7 @@ export default function RootLayout({
     "@type": "Person",
     name: AUTHOR_PROFILE.name,
     url: SITE_URL,
+    image: AUTHOR_PROFILE.photoUrl,
     jobTitle: AUTHOR_PROFILE.role,
     affiliation: {
       "@type": "CollegeOrUniversity",
@@ -84,6 +86,14 @@ export default function RootLayout({
       lang="en"
       className={`${newsreader.variable} ${inter.variable} ${jetbrains.variable}`}
     >
+      <head>
+        <link
+          rel="preload"
+          as="image"
+          href={AUTHOR_PROFILE.avatarUrl}
+          type="image/webp"
+        />
+      </head>
       <body className="min-h-screen antialiased">
         <script
           type="application/ld+json"
@@ -92,6 +102,7 @@ export default function RootLayout({
         <Navbar />
         <main>{children}</main>
         <Footer />
+        <GlobalImageLightbox />
       </body>
     </html>
   );

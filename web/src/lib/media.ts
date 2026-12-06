@@ -2,6 +2,12 @@ const BASE =
   "https://ifdpgpqubiwmnyexinlx.supabase.co/storage/v1/object/public/anubhavelhencewebsite";
 
 export const MEDIA = {
+  profile: {
+    avatarLocal: "/anubhav-avatar.webp",
+    photoCdn: `${BASE}/profile/anubhav-profile-photo.png`,
+    avatarCdn: `${BASE}/profile/anubhav-avatar.webp`,
+    cvPdf: `${BASE}/docs/CV_Anubhav_Elhence.pdf`,
+  },
   // Transparent chroma-keyed isometric hardware cutouts
   cutouts: {
     blackwellB300: `${BASE}/cutouts/cutout_gpu_blackwell_b300.png`,

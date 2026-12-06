@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FileText } from "lucide-react";
 import { AUTHOR_PROFILE } from "@/lib/b300-data";
 import { AuthorBioCard, NewsletterBox } from "@/components/AuthorBioCard";
 
@@ -20,6 +21,18 @@ export default function AboutPage() {
       <p className="mt-2 text-lg font-medium text-slate-700">
         {AUTHOR_PROFILE.role} · {AUTHOR_PROFILE.affiliation}
       </p>
+
+      <div className="mt-5">
+        <a
+          href={AUTHOR_PROFILE.cvUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 rounded-full bg-teal-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-teal-700"
+        >
+          <FileText className="h-4 w-4" />
+          Download Full Curriculum Vitae (PDF)
+        </a>
+      </div>
 
       <AuthorBioCard />
 

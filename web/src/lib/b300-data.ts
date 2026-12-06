@@ -16,6 +16,11 @@ export const AUTHOR_PROFILE = {
   github: "https://github.com/anubhavelhence",
   youtube: "https://www.youtube.com/@AIoTBlocks",
   researchgate: "https://www.researchgate.net/profile/Anubhav-Elhence",
+  cvUrl:
+    "https://ifdpgpqubiwmnyexinlx.supabase.co/storage/v1/object/public/anubhavelhencewebsite/docs/CV_Anubhav_Elhence.pdf",
+  avatarUrl: "/anubhav-avatar.webp",
+  photoUrl:
+    "https://ifdpgpqubiwmnyexinlx.supabase.co/storage/v1/object/public/anubhavelhencewebsite/profile/anubhav-profile-photo.png",
   site: SITE_URL,
 };
 

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Cpu, Terminal, BookOpen, User, ArrowUpRight, Rss } from "lucide-react";
+import { Cpu, Terminal, BookOpen, User, ArrowUpRight, Rss, FileText } from "lucide-react";
 import { AUTHOR_PROFILE } from "@/lib/b300-data";
 
 export function Navbar() {
@@ -18,9 +18,17 @@ export function Navbar() {
     <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-[#FAF9F5]/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
         <Link href="/" className="group flex items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-900 font-mono text-sm font-bold text-teal-400 shadow-sm ring-1 ring-slate-800 transition-transform group-hover:scale-105">
-            AE
-          </div>
+          <img
+            src={AUTHOR_PROFILE.avatarUrl}
+            alt={AUTHOR_PROFILE.name}
+            width={38}
+            height={38}
+            loading="eager"
+            decoding="sync"
+            fetchPriority="high"
+            data-no-lightbox="true"
+            className="h-9 w-9 rounded-full object-cover shadow-sm ring-2 ring-slate-900/10 transition-transform group-hover:scale-105"
+          />
           <div className="leading-tight">
             <div className="font-serif text-base font-semibold tracking-tight text-slate-900">
               Anubhav Elhence
@@ -63,6 +71,16 @@ export function Navbar() {
           >
             <Rss className="h-3.5 w-3.5" />
           </Link>
+          <a
+            href={AUTHOR_PROFILE.cvUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Download Curriculum Vitae (PDF)"
+            className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-800 shadow-xs transition hover:border-slate-900 hover:text-slate-950"
+          >
+            <FileText className="h-3.5 w-3.5 text-teal-700" />
+            CV
+          </a>
           <a
             href={AUTHOR_PROFILE.linkedin}
             target="_blank"
